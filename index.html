@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="LI SHIYI"
+  >
+
+  <title>LI SHIYI</title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="styles.css"
+  >
+</head>
+
+<body>
+
+  <!-- ================= Header ================= -->
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="#top">
+        LI<span>SHIYI</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#publications" data-i18n="navPublications">Publications</a>
+        <a href="#workexperience" data-i18n="navWorkExperience">Work Experience</a>
+
+        <div class="language-menu">
+          <button
+            class="language-toggle"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span data-i18n="languageButton">Language</span>
+            <span class="language-arrow" aria-hidden="true">▾</span>
+          </button>
+
+          <div class="language-dropdown" role="menu">
+            <button type="button" data-lang="en" role="menuitem">English</button>
+            <button type="button" data-lang="zh" role="menuitem">中文</button>
+            <button type="button" data-lang="ko" role="menuitem">한국어</button>
+          </div>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= Hero ================= -->
+
+    <section class="hero">
+      <div class="hero-grid container">
+
+        <div class="hero-copy reveal">
+
+          <div class="hero-name-row">
+            <h1 data-i18n="name">LI SHIYI</h1>
+
+            <img
+              src="LISHIYI.jpg"
+              alt="Portrait of LI SHIYI"
+            >
+          </div>
+
+          <p class="hero-subtitle" data-i18n-html="heroSubtitle">
+            Deep Learning · Sensor Fusion<br>
+            Indoor Localization · AI-Based Localization<br>
+            AI-Based Vehicle Dead Reckoning
+          </p>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+
+          <svg
+            class="car-wireframe"
+            viewBox="0 0 720 420"
+            role="img"
+            aria-label="Abstract wireframe vehicle illustration"
+          >
+            <defs>
+              <linearGradient
+                id="lineGrad"
+                x1="0"
+                y1="0"
+                x2="1"
+                y2="1"
+              >
+                <stop
+                  offset="0%"
+                  stop-color="#5aa2ff"
+                >
+
+                <stop
+                  offset="100%"
+                  stop-color="#0a5cff"
+                >
+              </linearGradient>
+
+              <filter id="glow">
+                <feGaussianBlur
+                  stdDeviation="3"
+                  result="blur"
+                >
+
+                <feMerge>
+                  <feMergeNode in="blur"></feMergeNode>
+                  <feMergeNode in="SourceGraphic"></feMergeNode>
+                </feMerge>
+              </filter>
+            </defs>
+
+            <g
+              fill="none"
+              stroke="url(#lineGrad)"
+              stroke-width="2"
+              opacity="0.95"
+              filter="url(#glow)"
+            >
+              <path d="M72 266 L104 220 L180 194 L266 130 L430 118 L520 158 L610 210 L656 268 L628 305 L92 305 Z"></path>
+
+              <path d="M186 194 L286 158 L430 151 L515 183"></path>
+
+              <path d="M286 158 L320 128 M430 151 L432 119"></path>
+
+              <path d="M110 220 L214 230 L525 228 L611 210"></path>
+
+              <path d="M170 194 L148 267 M525 183 L566 267"></path>
+
+              <ellipse
+                cx="196"
+                cy="292"
+                rx="56"
+                ry="56"
+              ></ellipse>
+
+              <ellipse
+                cx="548"
+                cy="292"
+                rx="56"
+                ry="56"
+              ></ellipse>
+
+              <ellipse
+                cx="196"
+                cy="292"
+                rx="28"
+                ry="28"
+              ></ellipse>
+
+              <ellipse
+                cx="548"
+                cy="292"
+                rx="28"
+                ry="28"
+              ></ellipse>
+
+              <path
+                d="M95 306 H628"
+                opacity="0.4"
+              ></path>
+
+              <path
+                d="M118 244 H608"
+                opacity="0.35"
+              ></path>
+
+              <path
+                d="M238 124 L279 82 L451 82 L502 122"
+                opacity="0.35"
+              ></path>
+            </g>
+
+            <g
+              stroke="#1e73ff"
+              stroke-width="1"
+              opacity="0.25"
+            >
+              <path d="M30 344 H690"></path>
+              <path d="M60 370 H660"></path>
+              <path d="M100 396 H620"></path>
+              <path d="M90 332 L36 404"></path>
+              <path d="M180 332 L144 404"></path>
+              <path d="M270 332 L252 404"></path>
+              <path d="M360 332 V404"></path>
+              <path d="M450 332 L468 404"></path>
+              <path d="M540 332 L576 404"></path>
+              <path d="M630 332 L684 404"></path>
+            </g>
+          </svg>
+
+          <div class="visual-label label-one" data-i18n="smartphoneImu">
+            Smartphone IMU
+          </div>
+
+          <div class="visual-label label-two">
+            AI-DR
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= About Me ================= -->
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+
+        <div class="section-heading reveal">
+
+          <p class="eyebrow dark" data-i18n="aboutTitle">
+            About Me
+          </p>
+
+          <h3 data-i18n="educationTitle">Education</h3>
+
+          <p data-i18n="educationSummary">
+            Hallym University, M.S. Student in Computer Engineering
+          </p>
+
+          <h3 data-i18n="languageTitle">Language</h3>
+
+          <p data-i18n="languageSummary">
+            Chinese (Native) · Korean (TOPIK Level 4) · English
+          </p>
+
+          <h3>GitHub</h3>
+
+          <p>
+            <a
+              href="https://github.com/LISHIYI-Levon"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/LISHIYI-Levon
+            </a>
+          </p>
+
+        </div>
+
+        <div class="timeline reveal">
+
+          <article>
+            <span data-i18n="masterPeriod">
+              Mar. 2025 – Feb. 2027 (Expected)
+            </span>
+
+            <h3 data-i18n="masterDegree">
+              M.S. in Computer Engineering
+            </h3>
+
+            <p data-i18n-html="masterDetails">
+              Hallym University<br>
+              Next Navigation Lab | Advisor: Prof. Beomju Shin
+            </p>
+          </article>
+
+          <article>
+            <span data-i18n="bachelorPeriod">
+              Mar. 2021 – Feb. 2025
+            </span>
+
+            <h3 data-i18n="bachelorDegree">
+              B.S. in Big Data
+            </h3>
+
+            <p data-i18n="hallymUniversity">
+              Hallym University
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= Technical Skills ================= -->
+
+    <section class="section alt" id="skills">
+      <div class="container">
+
+        <div class="section-heading compact reveal">
+          <p class="eyebrow dark" data-i18n="skillsTitle">
+            Technical Skills
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card reveal">
+            <h3 data-i18n="developmentTitle">Development</h3>
+            <p>Python · Kotlin · Android · Git</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3 data-i18n="deepLearningTitle">Deep Learning</h3>
+            <p>PyTorch · LSTM · Attention</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3 data-i18n="sensorFusionTitle">Sensor Fusion</h3>
+            <p>IMU · OBD</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3 data-i18n="localizationTitle">Localization</h3>
+            <p>
+              AI-DR · AI-PDR · RadioMap · Fingerprinting
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= Research Output ================= -->
+
+    <section class="section" id="publications">
+      <div class="container">
+
+        <div class="section-heading compact reveal">
+          <p class="eyebrow dark" data-i18n="researchOutputTitle">
+            Research Output
+          </p>
+        </div>
+
+        <div class="publication-grid">
+
+          <!-- Paper 1 -->
+
+          <article class="publication-card reveal">
+
+            <h3>
+              <a
+                href="https://www.mdpi.com/2076-3417/15/16/8824"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Deep Learning-Based Vehicle Speed Estimation Using Smartphone Sensors in GNSS-Denied Environment
+              </a>
+            </h3>
+
+            <p>
+              Beomju Shin*,
+              <strong>Shiyi Li</strong>,
+              Boseong Kim
+            </p>
+
+            <small>
+              Applied Sciences (MDPI), 2025
+            </small>
+
+          </article>
+
+          <!-- Paper 2 -->
+
+          <article class="publication-card reveal">
+
+            <h3>
+              <a
+                href="https://www.mdpi.com/2076-3417/16/5/2552"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                AI-Generated Spatial Pattern Matching for Hospital Indoor Positioning
+              </a>
+            </h3>
+
+            <p>
+              Boseong Kim,
+              <strong>Shiyi Li</strong>,
+              Jaewi Kim,
+              Beomju Shin
+            </p>
+
+            <small>
+              Applied Sciences (MDPI), 2026
+            </small>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= Work Experience ================= -->
+
+    <section class="section" id="workexperience">
+      <div class="container">
+
+        <div class="section-heading compact reveal">
+          <p class="eyebrow dark" data-i18n="workExperienceTitle">
+            Work Experience
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+
+          <article>
+            <span>0000 – 0000</span>
+            <h3 data-i18n="positionPlaceholder">Position</h3>
+            <p data-i18n="workDetailsPlaceholder">Organization and work details</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= Footer ================= -->
+
+  <footer>
+    <div class="container">
+      © LI SHIYI
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
