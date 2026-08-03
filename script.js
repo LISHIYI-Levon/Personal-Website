@@ -66,8 +66,7 @@ const translations = {
 
     heroSubtitle:
       "Deep Learning · Sensor Fusion<br>" +
-      "Indoor Localization · AI-Based Localization<br>" +
-      "AI-Based Vehicle Dead Reckoning",
+      "Indoor Localization · AI-Based Localization<br>" ,
 
     smartphoneImu:"Smartphone IMU",
 
@@ -79,7 +78,7 @@ const translations = {
 
     languageTitle:"Language",
     languageSummary:
-      "Chinese (Native) · Korean (TOPIK Level 4) · English",
+      "Chinese (Native) · Korean (TOPIK Level 4)",
 
     masterPeriod:
       "Mar. 2025 – Feb. 2027 (Expected)",
@@ -139,8 +138,7 @@ const translations = {
 
     heroSubtitle:
       "深度学习 · 传感器融合<br>" +
-      "室内定位 · 基于人工智能的定位<br>" +
-      "基于人工智能的车辆航位推算",
+      "室内定位 · 基于人工智能的定位<br>",
 
     smartphoneImu:
       "智能手机 IMU",
@@ -158,7 +156,7 @@ const translations = {
       "语言能力",
 
     languageSummary:
-      "中文（母语）· 韩语（TOPIK 4级）· 英语",
+      "中文（母语）· 韩语（TOPIK 4级）",
 
     masterPeriod:
       "2025年3月 – 2027年2月（预计）",
@@ -168,7 +166,7 @@ const translations = {
 
     masterDetails:
       "韩林大学<br>" +
-      "Next Navigation Lab｜导师：申范柱教授",
+      "Next Navigation Lab｜导师：Beomju Shin教授",
 
     bachelorPeriod:
       "2021年3月 – 2025年2月",
@@ -218,8 +216,7 @@ const translations = {
 
     heroSubtitle:
       "딥러닝 · 센서 융합<br>" +
-      "실내 측위 · AI 기반 측위<br>" +
-      "AI 기반 차량 추측항법",
+      "실내 측위 · AI 기반 측위<br>" ,
 
     smartphoneImu:
       "스마트폰 IMU",
@@ -237,7 +234,7 @@ const translations = {
       "언어 능력",
 
     languageSummary:
-      "중국어(모국어) · 한국어(TOPIK 4급) · 영어",
+      "중국어(모국어) · 한국어(TOPIK 4급)",
 
     masterPeriod:
       "2025년 3월 – 2027년 2월(예정)",
