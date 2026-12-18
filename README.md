@@ -1,7 +1,5 @@
 # LISHIYI Portfolio Website
 
-Link : [Visit the live website](https://lishiyi-levon.github.io/Personal-Website/)
-
 ## Open locally
 Double-click `index.html`.
 

@@ -899,6 +899,12 @@ footer{
     margin-top:10px;
     box-shadow:none;
   }
+  #about .about-grid {
+  align-items: start;
 }
 
+#about .about-grid > .section-heading > .about-heading:first-child {
+  margin-top: 0;
+}
+}
 

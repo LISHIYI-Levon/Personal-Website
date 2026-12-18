@@ -72,10 +72,6 @@ const translations = {
 
     aboutTitle:"About Me",
 
-    educationTitle:"Education",
-    educationSummary:
-      "Hallym University, M.S. Student in Computer Engineering",
-
     languageTitle:"Language",
     languageSummary:
       "Chinese (Native) · Korean",
@@ -89,8 +85,7 @@ const translations = {
       "M.S. in Computer Engineering",
 
     masterDetails:
-      "Hallym University<br>" +
-      "Next Navigation Lab | Advisor: Prof. Beomju Shin",
+      "Hallym University | Next Navigation Lab(NNL)",
 
     bachelorPeriod:
       "Mar. 2021 – Feb. 2025",
@@ -148,12 +143,6 @@ const translations = {
     aboutTitle:
       "关于我",
 
-    educationTitle:
-      "教育背景",
-
-    educationSummary:
-      "韩林大学，计算机工程硕士研究生",
-
     languageTitle:
       "语言能力",
 
@@ -169,8 +158,7 @@ const translations = {
       "计算机工程硕士",
 
     masterDetails:
-      "韩林大学<br>" +
-      "Next Navigation Lab｜导师：Beomju Shin教授",
+      "韩林大学 | Next Navigation Lab(NNL)",
 
     bachelorPeriod:
       "2021年3月 – 2025年8月",
@@ -228,12 +216,6 @@ const translations = {
     aboutTitle:
       "소개",
 
-    educationTitle:
-      "학력",
-
-    educationSummary:
-      "한림대학교 컴퓨터공학 석사과정",
-
     languageTitle:
       "언어 능력",
 
@@ -249,8 +231,7 @@ const translations = {
       "컴퓨터공학 석사과정",
 
     masterDetails:
-      "한림대학교<br>" +
-      "Next Navigation Lab | 지도교수: 신범주 교수",
+      "한림대학교 | Next Navigation Lab(NNL)",
 
     bachelorPeriod:
       "2021년 3월 – 2025년 2월",
