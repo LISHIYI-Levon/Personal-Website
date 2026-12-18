@@ -78,10 +78,12 @@ const translations = {
 
     languageTitle:"Language",
     languageSummary:
-      "Chinese (Native) · Korean (TOPIK Level 4)",
+      "Chinese (Native) · Korean",
+
+    emailTitle: "Email",
 
     masterPeriod:
-      "Mar. 2025 – Feb. 2027 (Expected)",
+      "Mar. 2025 – Aug. 2027 (Expected)",
 
     masterDegree:
       "M.S. in Computer Engineering",
@@ -156,10 +158,12 @@ const translations = {
       "语言能力",
 
     languageSummary:
-      "中文（母语）· 韩语（TOPIK 4级）",
+      "中文（母语）· 韩语",
+
+    emailTitle: "邮箱",
 
     masterPeriod:
-      "2025年3月 – 2027年2月（预计）",
+      "2025年 3月 – 2027年 8月（预计）",
 
     masterDegree:
       "计算机工程硕士",
@@ -169,7 +173,7 @@ const translations = {
       "Next Navigation Lab｜导师：Beomju Shin教授",
 
     bachelorPeriod:
-      "2021年3月 – 2025年2月",
+      "2021年3月 – 2025年8月",
 
     bachelorDegree:
       "大数据专业学士",
@@ -234,10 +238,12 @@ const translations = {
       "언어 능력",
 
     languageSummary:
-      "중국어(모국어) · 한국어(TOPIK 4급)",
+      "중국어(모국어) · 한국어",
+
+    emailTitle: "이메일",
 
     masterPeriod:
-      "2025년 3월 – 2027년 2월(예정)",
+      "2025년 3월 – 2027년 8월(예정)",
 
     masterDegree:
       "컴퓨터공학 석사과정",

@@ -256,20 +256,29 @@
             About Me
           </p>
 
-          <h3 data-i18n="educationTitle">Education</h3>
-
+          <h3 class="about-heading">
+            <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/icons/mortarboard-fill.svg"
+                alt="" width="18" height="18">
+            <span data-i18n="educationTitle">Education</span>
+          </h3>
           <p data-i18n="educationSummary">
             Hallym University, M.S. Student in Computer Engineering
           </p>
 
-          <h3 data-i18n="languageTitle">Language</h3>
-
+          <h3 class="about-heading">
+            <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/icons/translate.svg"
+                alt="" width="18" height="18">
+            <span data-i18n="languageTitle">Language</span>
+          </h3>
           <p data-i18n="languageSummary">
-            Chinese (Native) · Korean (TOPIK Level 4)
+            Chinese (Native) · Korean
           </p>
 
-          <h3>GitHub</h3>
-
+          <h3 class="about-heading">
+            <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/icons/github.svg"
+                alt="" width="18" height="18">
+            <span>GitHub</span>
+          </h3>
           <p>
             <a
               href="https://github.com/LISHIYI-Levon"
@@ -280,13 +289,19 @@
             </a>
           </p>
 
+          <h3><span aria-hidden="true">✉</span> <span data-i18n="emailTitle">Email</span></h3>
+          <p>
+            <a href="mailto:L11.LiShiyi@gmail.com">L11.LiShiyi@gmail.com</a> ·
+            <a href="mailto:1723123492@qq.com">1723123492@qq.com</a>
+          </p>
+
         </div>
 
         <div class="timeline reveal">
 
           <article>
             <span data-i18n="masterPeriod">
-              Mar. 2025 – Feb. 2027 (Expected)
+              Mar. 2025 – Aug. 2027 (Expected)
             </span>
 
             <h3 data-i18n="masterDegree">
@@ -333,23 +348,23 @@
 
           <div class="skill-card reveal">
             <h3 data-i18n="developmentTitle">Development</h3>
-            <p>Python · Kotlin · Android · Git</p>
+            <p>Python · Kotlin · Android · Git · ONNX Runtime</p>
           </div>
 
           <div class="skill-card reveal">
             <h3 data-i18n="deepLearningTitle">Deep Learning</h3>
-            <p>PyTorch · LSTM · Attention</p>
+            <p>	PyTorch · LSTM · ResNet · Transformer · Multi-Head Attention</p>
           </div>
 
           <div class="skill-card reveal">
             <h3 data-i18n="sensorFusionTitle">Sensor Fusion</h3>
-            <p>IMU · OBD</p>
+            <p>	Smartphone IMU · OBD-II · CAN Frame Decoding · Kvaser CANlib</p>
           </div>
 
           <div class="skill-card reveal">
             <h3 data-i18n="localizationTitle">Localization</h3>
             <p>
-              AI-DR · AI-PDR · RadioMap · Fingerprinting
+              AI-Dead Reckoning · AI-Pedestrian Dead Reckoning · Fingerprinting · Surface Correlation
             </p>
           </div>
 
@@ -361,73 +376,61 @@
     <!-- ================= Research Output ================= -->
 
     <section class="section" id="publications">
-      <div class="container">
+  <div class="container">
 
-        <div class="section-heading compact reveal">
-          <p class="eyebrow dark" data-i18n="researchOutputTitle">
-            Research Output
-          </p>
-        </div>
+    <div class="section-heading compact reveal">
+      <p class="eyebrow dark" data-i18n="researchOutputTitle">
+        Research Output
+      </p>
+    </div>
 
-        <div class="publication-grid">
+    <div class="publication-grid">
 
-          <!-- Paper 1 -->
+      <article class="publication-card reveal">
+        <h3>
+          <a
+            href="https://www.mdpi.com/2076-3417/16/5/2552"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            AI-Generated Spatial Pattern Matching for Hospital Indoor Positioning
+          </a>
+        </h3>
 
-          <article class="publication-card reveal">
+        <p>
+          Boseong Kim,
+          <strong>Shiyi Li</strong>,
+          Jaewi Kim,
+          Beomju Shin
+        </p>
 
-            <h3>
-              <a
-                href="https://www.mdpi.com/2076-3417/15/16/8824"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Deep Learning-Based Vehicle Speed Estimation Using Smartphone Sensors in GNSS-Denied Environment
-              </a>
-            </h3>
+        <small>Applied Sciences (MDPI), 2026</small>
+      </article>
 
-            <p>
-              Beomju Shin*,
-              <strong>Shiyi Li</strong>,
-              Boseong Kim
-            </p>
+      <article class="publication-card reveal">
+        <h3>
+          <a
+            href="https://www.mdpi.com/2076-3417/15/16/8824"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Deep Learning-Based Vehicle Speed Estimation Using Smartphone Sensors in GNSS-Denied Environment
+          </a>
+        </h3>
 
-            <small>
-              Applied Sciences (MDPI), 2025
-            </small>
+        <p>
+          Beomju Shin*,
+          <strong>Shiyi Li</strong>,
+          Boseong Kim
+        </p>
 
-          </article>
+        <small>Applied Sciences (MDPI), 2025</small>
+      </article>
 
-          <!-- Paper 2 -->
+    </div>
 
-          <article class="publication-card reveal">
-
-            <h3>
-              <a
-                href="https://www.mdpi.com/2076-3417/16/5/2552"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                AI-Generated Spatial Pattern Matching for Hospital Indoor Positioning
-              </a>
-            </h3>
-
-            <p>
-              Boseong Kim,
-              <strong>Shiyi Li</strong>,
-              Jaewi Kim,
-              Beomju Shin
-            </p>
-
-            <small>
-              Applied Sciences (MDPI), 2026
-            </small>
-
-          </article>
-
-        </div>
-
-      </div>
-    </section>
+  </div>
+</section>
 
     <!-- ================= Work Experience ================= -->
 
